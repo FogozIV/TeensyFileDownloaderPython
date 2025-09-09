@@ -1,0 +1,66 @@
+{
+  "controller": {
+    "triple_parameters": {
+      "speed_min_l": 0,
+      "speed_min_r": 0,
+      "maxValueDistance": 4095,
+      "maxValueDistanceAngle": 4095,
+      "maxValueAngular": 4095,
+      "speed_mode": 0
+    },
+    "type": 1,
+    "distance_controller": {
+      "type": 4,
+      "ff_gain": 3.034063627,
+      "feedforward_type": 0,
+      "controller": {
+        "ki": 109.4330606,
+        "kp": 35.82561265,
+        "anti_windup": 500,
+        "type": 3,
+        "kd": 7.316025905,
+        "N": 10
+      }
+    },
+    "angle_controller": {
+      "ki": 166.864530,
+      "kp": 58.964900,
+      "anti_windup": 100,
+      "type": 1,
+      "kd": 13.752037
+    }
+  },
+  "distance_estimator_bandwidth": 80,
+  "angle_estimator_bandwidth": 80,
+  "position_parameters": {
+    "track_mm": -197.1236433,
+    "left_wheel_diam": 0.082176323,
+    "right_wheel_diam": -0.082439216
+  },
+  "position_parameters_wheel": {
+    "track_mm": 241.7197108,
+    "left_wheel_diam": -0.09743442,
+    "right_wheel_diam": -0.097825634
+  },
+  "tolerances": {
+    "curvilinear_tolerance": 2,
+    "ticks_in_curvilinear_tolerance": 20,
+    "angular_tolerance": 1,
+    "ticks_in_angular_tolerance": 20,
+    "distance_to_point": 5,
+    "ticks_in_distance_to_point": 20
+  },
+  "motor": {
+    "inversed": true,
+    "left_motor": {
+      "resolution": 12,
+      "max_pwm": 4095,
+      "inversed": false
+    },
+    "right_motor": {
+      "resolution": 12,
+      "max_pwm": 4095,
+      "inversed": true
+    }
+  }
+}
